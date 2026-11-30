@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I asked my GPS for the meaning of life. It said 'recalculating' — the most honest answer I've ever heard.";
+  "I asked my GPS the meaning of life. It said 'recalculating.' Honestly? Fair.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
